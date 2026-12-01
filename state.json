@@ -2,11 +2,11 @@
   "entries": {
     "2226": {
       "category": "路線バス",
-      "date": "2026.11.10",
+      "date": "2026.12.01",
       "first_seen": "2026-08-13T10:43:42.648620+09:00",
       "id": "2226",
       "pdf_url": "https://www.shinkibus.co.jp/sys/whatsnew/download/2226",
-      "title": "【11月17日中止, 12月19日までの臨時バス情報を更新】🎤ジーライオンアリーナ神戸🏀へのアクセスのご案内",
+      "title": "【1月2日までの臨時バス情報を更新】🎤ジーライオンアリーナ神戸🏀へのアクセスのご案内",
       "url": "https://www.shinkibus.co.jp/sys/frames/view/2226"
     },
     "2413": {
@@ -431,7 +431,16 @@
       "pdf_url": "https://www.shinkibus.co.jp/sys/whatsnew/download/2635",
       "title": "12月19日・20日および12月24日・25日の特別ダイヤについて【ポートループ・シティループ】",
       "url": "https://www.shinkibus.co.jp/sys/frames/view/2635"
+    },
+    "2639": {
+      "category": "路線バス",
+      "date": "2026.11.30",
+      "first_seen": "2026-12-01T19:09:29.105738+09:00",
+      "id": "2639",
+      "pdf_url": "",
+      "title": "【北条営業所（乗車券発売窓口）】１２月臨時休業日のお知らせ",
+      "url": "https://www.shinkibus.co.jp/sys/frames/view/2639"
     }
   },
-  "updated_at": "2026-11-30T11:55:13.080490+09:00"
+  "updated_at": "2026-12-01T19:09:30.997302+09:00"
 }
