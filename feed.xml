@@ -5,7 +5,23 @@
     <link>https://www.shinkibus.co.jp/sys/frames/lists01</link>
     <description>神姫バス公式サイトの新着情報を非公式にRSS化したものです。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 08 Dec 2026 16:15:46 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 15:05:44 +0900</lastBuildDate>
+    <item>
+      <title>【ウイング神姫 赤穂営業所（乗車券発売窓口）】 １２月臨時休業のお知らせ</title>
+      <link>https://www.shinkibus.co.jp/sys/frames/view/2634</link>
+      <guid isPermaLink="false">shinkibus-2634</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0900</pubDate>
+      <category>路線バス</category>
+      <description>2026.12.09 / 路線バス</description>
+    </item>
+    <item>
+      <title>👘「冬巡業 大相撲三田場所」の開催に伴い、新三田駅からの直通バスを運行します！🚌</title>
+      <link>https://www.shinkibus.co.jp/sys/frames/view/2643</link>
+      <guid isPermaLink="false">shinkibus-2643</guid>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 +0900</pubDate>
+      <category>路線バス</category>
+      <description>2026.12.08 / 路線バス</description>
+    </item>
     <item>
       <title>【三木営業所（乗車券発売窓口）】 １月臨時休業のお知らせ</title>
       <link>https://www.shinkibus.co.jp/sys/frames/view/2640</link>
@@ -37,14 +53,6 @@
       <pubDate>Fri, 27 Nov 2026 09:00:00 +0900</pubDate>
       <category>路線バス</category>
       <description>2026.11.27 / 路線バス / PDF: &lt;a href="https://www.shinkibus.co.jp/sys/whatsnew/download/2635"&gt;https://www.shinkibus.co.jp/sys/whatsnew/download/2635&lt;/a&gt;</description>
-    </item>
-    <item>
-      <title>【ウイング神姫 赤穂営業所（乗車券発売窓口）】 １２月臨時休業のお知らせ</title>
-      <link>https://www.shinkibus.co.jp/sys/frames/view/2634</link>
-      <guid isPermaLink="false">shinkibus-2634</guid>
-      <pubDate>Wed, 25 Nov 2026 09:00:00 +0900</pubDate>
-      <category>路線バス</category>
-      <description>2026.11.25 / 路線バス</description>
     </item>
     <item>
       <title>【三木営業所（乗車券発売窓口）】 １２月臨時休業のお知らせ</title>
@@ -397,14 +405,6 @@
       <pubDate>Mon, 15 Jun 2026 09:00:00 +0900</pubDate>
       <category>路線バス</category>
       <description>2026.06.15 / 路線バス / PDF: &lt;a href="https://www.shinkibus.co.jp/sys/whatsnew/download/2485"&gt;https://www.shinkibus.co.jp/sys/whatsnew/download/2485&lt;/a&gt;</description>
-    </item>
-    <item>
-      <title>2026年6月6日（土）ダイヤ改正について</title>
-      <link>https://www.shinkibus.co.jp/sys/frames/view/2510</link>
-      <guid isPermaLink="false">shinkibus-2510</guid>
-      <pubDate>Fri, 29 May 2026 09:00:00 +0900</pubDate>
-      <category>路線バス</category>
-      <description>2026.05.29 / 路線バス / PDF: &lt;a href="https://www.shinkibus.co.jp/sys/whatsnew/download/2510"&gt;https://www.shinkibus.co.jp/sys/whatsnew/download/2510&lt;/a&gt;</description>
     </item>
   </channel>
 </rss>
