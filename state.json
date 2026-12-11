@@ -389,7 +389,7 @@
     },
     "2630": {
       "category": "路線バス",
-      "date": "2026.11.16",
+      "date": "2026.12.11",
       "first_seen": "2026-11-16T10:21:03.676616+09:00",
       "id": "2630",
       "pdf_url": "https://www.shinkibus.co.jp/sys/whatsnew/download/2630",
@@ -460,5 +460,5 @@
       "url": "https://www.shinkibus.co.jp/sys/frames/view/2643"
     }
   },
-  "updated_at": "2026-12-10T18:56:10.407022+09:00"
+  "updated_at": "2026-12-11T20:06:34.055244+09:00"
 }
