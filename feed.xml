@@ -5,7 +5,7 @@
     <link>https://www.shinkibus.co.jp/sys/frames/lists01</link>
     <description>神姫バス公式サイトの新着情報を非公式にRSS化したものです。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 20:06:34 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 20:27:46 +0900</lastBuildDate>
     <item>
       <title>「Himeji大手前通り・姫路城イルミネーション歩行者天国」開催に伴う迂回運行について</title>
       <link>https://www.shinkibus.co.jp/sys/frames/view/2630</link>
@@ -117,6 +117,14 @@
       <pubDate>Tue, 03 Nov 2026 09:00:00 +0900</pubDate>
       <category>路線バス</category>
       <description>2026.11.03 / 路線バス</description>
+    </item>
+    <item>
+      <title>＼ 神戸市西区から三宮へ、乗り換えなしの直通バス🚌！特急・快速 高丘・宮下・白水〜神戸三宮線のご案内 /／</title>
+      <link>https://www.shinkibus.co.jp/sys/frames/view/2645</link>
+      <guid isPermaLink="false">shinkibus-2645</guid>
+      <pubDate>Sun, 01 Nov 2026 09:00:00 +0900</pubDate>
+      <category>路線バス</category>
+      <description>2026.11.01 / 路線バス</description>
     </item>
     <item>
       <title>カルマの祭（11/14・15）開催に合わせ、加古川駅北口～日岡山公園間で臨時直通バスを運行します！</title>
@@ -397,14 +405,6 @@
       <pubDate>Fri, 26 Jun 2026 09:00:00 +0900</pubDate>
       <category>路線バス</category>
       <description>2026.06.26 / 路線バス</description>
-    </item>
-    <item>
-      <title>【西神中央駅前案内所】 7/1(水)より営業時間変更のお知らせ</title>
-      <link>https://www.shinkibus.co.jp/sys/frames/view/2485</link>
-      <guid isPermaLink="false">shinkibus-2485</guid>
-      <pubDate>Mon, 15 Jun 2026 09:00:00 +0900</pubDate>
-      <category>路線バス</category>
-      <description>2026.06.15 / 路線バス / PDF: &lt;a href="https://www.shinkibus.co.jp/sys/whatsnew/download/2485"&gt;https://www.shinkibus.co.jp/sys/whatsnew/download/2485&lt;/a&gt;</description>
     </item>
   </channel>
 </rss>
