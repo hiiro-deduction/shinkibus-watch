@@ -5,7 +5,15 @@
     <link>https://www.shinkibus.co.jp/sys/frames/lists01</link>
     <description>神姫バス公式サイトの新着情報を非公式にRSS化したものです。</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 12 Dec 2026 20:27:46 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 18:15:49 +0900</lastBuildDate>
+    <item>
+      <title>2026年12月20日(日) 三田国際マスターズマラソン開催に伴う運行内容変更について</title>
+      <link>https://www.shinkibus.co.jp/sys/frames/view/2647</link>
+      <guid isPermaLink="false">shinkibus-2647</guid>
+      <pubDate>Sun, 13 Dec 2026 09:00:00 +0900</pubDate>
+      <category>路線バス</category>
+      <description>2026.12.13 / 路線バス / PDF: &lt;a href="https://www.shinkibus.co.jp/sys/whatsnew/download/2647"&gt;https://www.shinkibus.co.jp/sys/whatsnew/download/2647&lt;/a&gt;</description>
+    </item>
     <item>
       <title>「Himeji大手前通り・姫路城イルミネーション歩行者天国」開催に伴う迂回運行について</title>
       <link>https://www.shinkibus.co.jp/sys/frames/view/2630</link>
@@ -397,14 +405,6 @@
       <pubDate>Mon, 06 Jul 2026 09:00:00 +0900</pubDate>
       <category>路線バス</category>
       <description>2026.07.06 / 路線バス / PDF: &lt;a href="https://www.shinkibus.co.jp/sys/whatsnew/download/2526"&gt;https://www.shinkibus.co.jp/sys/whatsnew/download/2526&lt;/a&gt;</description>
-    </item>
-    <item>
-      <title>女性優先座席の見直しについて（三田地区）</title>
-      <link>https://www.shinkibus.co.jp/sys/frames/view/2523</link>
-      <guid isPermaLink="false">shinkibus-2523</guid>
-      <pubDate>Fri, 26 Jun 2026 09:00:00 +0900</pubDate>
-      <category>路線バス</category>
-      <description>2026.06.26 / 路線バス</description>
     </item>
   </channel>
 </rss>
