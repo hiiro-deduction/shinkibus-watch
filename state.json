@@ -2,11 +2,11 @@
   "entries": {
     "2226": {
       "category": "路線バス",
-      "date": "2026.12.16",
+      "date": "2026.12.18",
       "first_seen": "2026-08-13T10:43:42.648620+09:00",
       "id": "2226",
       "pdf_url": "https://www.shinkibus.co.jp/sys/whatsnew/download/2226",
-      "title": "【クリスマス期間対応追加・1月25日までの臨時バス情報を更新】🎤ジーライオンアリーナ神戸🏀へのアクセスのご案内",
+      "title": "【クリスマス/年末年始対応追加・1月25日までの臨時バス情報を更新】🎤ジーライオンアリーナ神戸🏀へのアクセスのご案内",
       "url": "https://www.shinkibus.co.jp/sys/frames/view/2226"
     },
     "2413": {
@@ -476,7 +476,16 @@
       "pdf_url": "https://www.shinkibus.co.jp/sys/whatsnew/download/2647",
       "title": "2026年12月20日(日) 三田国際マスターズマラソン開催に伴う運行内容変更について",
       "url": "https://www.shinkibus.co.jp/sys/frames/view/2647"
+    },
+    "2651": {
+      "category": "路線バス",
+      "date": "2026.12.17",
+      "first_seen": "2026-12-18T09:57:56.100422+09:00",
+      "id": "2651",
+      "pdf_url": "https://www.shinkibus.co.jp/sys/whatsnew/download/2651",
+      "title": "2026年末から2027年始の運行について【ポートループ・シティループ】",
+      "url": "https://www.shinkibus.co.jp/sys/frames/view/2651"
     }
   },
-  "updated_at": "2026-12-17T10:54:01.494451+09:00"
+  "updated_at": "2026-12-18T09:57:58.049178+09:00"
 }
