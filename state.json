@@ -1,5 +1,14 @@
 {
   "entries": {
+    "2150": {
+      "category": "路線バス",
+      "date": "2026.12.18",
+      "first_seen": "2026-12-19T09:51:58.415989+09:00",
+      "id": "2150",
+      "pdf_url": "https://www.shinkibus.co.jp/sys/whatsnew/download/2150",
+      "title": "2026～2027年 年末年始 お客様センターおよび乗車券発売窓口の営業時間について",
+      "url": "https://www.shinkibus.co.jp/sys/frames/view/2150"
+    },
     "2226": {
       "category": "路線バス",
       "date": "2026.12.18",
@@ -487,5 +496,5 @@
       "url": "https://www.shinkibus.co.jp/sys/frames/view/2651"
     }
   },
-  "updated_at": "2026-12-18T09:57:58.049178+09:00"
+  "updated_at": "2026-12-19T09:52:00.340820+09:00"
 }

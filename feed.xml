@@ -5,7 +5,7 @@
     <link>https://www.shinkibus.co.jp/sys/frames/lists01</link>
     <description>神姫バス公式サイトの新着情報を非公式にRSS化したものです。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 09:57:58 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 09:52:00 +0900</lastBuildDate>
     <item>
       <title>【クリスマス/年末年始対応追加・1月25日までの臨時バス情報を更新】🎤ジーライオンアリーナ神戸🏀へのアクセスのご案内</title>
       <link>https://www.shinkibus.co.jp/sys/frames/view/2226</link>
@@ -13,6 +13,14 @@
       <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
       <category>路線バス</category>
       <description>2026.12.18 / 路線バス / PDF: &lt;a href="https://www.shinkibus.co.jp/sys/whatsnew/download/2226"&gt;https://www.shinkibus.co.jp/sys/whatsnew/download/2226&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>2026～2027年 年末年始 お客様センターおよび乗車券発売窓口の営業時間について</title>
+      <link>https://www.shinkibus.co.jp/sys/frames/view/2150</link>
+      <guid isPermaLink="false">shinkibus-2150</guid>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
+      <category>路線バス</category>
+      <description>2026.12.18 / 路線バス / PDF: &lt;a href="https://www.shinkibus.co.jp/sys/whatsnew/download/2150"&gt;https://www.shinkibus.co.jp/sys/whatsnew/download/2150&lt;/a&gt;</description>
     </item>
     <item>
       <title>2026年末から2027年始の運行について【ポートループ・シティループ】</title>
@@ -397,14 +405,6 @@
       <pubDate>Thu, 23 Jul 2026 09:00:00 +0900</pubDate>
       <category>路線バス</category>
       <description>2026.07.23 / 路線バス</description>
-    </item>
-    <item>
-      <title>お盆期間の西神墓園臨時便運行について</title>
-      <link>https://www.shinkibus.co.jp/sys/frames/view/2529</link>
-      <guid isPermaLink="false">shinkibus-2529</guid>
-      <pubDate>Thu, 16 Jul 2026 09:00:00 +0900</pubDate>
-      <category>路線バス</category>
-      <description>2026.07.16 / 路線バス / PDF: &lt;a href="https://www.shinkibus.co.jp/sys/whatsnew/download/2529"&gt;https://www.shinkibus.co.jp/sys/whatsnew/download/2529&lt;/a&gt;</description>
     </item>
   </channel>
 </rss>
